@@ -41,10 +41,12 @@ Follow [DATASETS.md](https://github.com/payamsiabd/BLEND/blob/main/DATASETS.md) 
 If you find BLEND useful in your research, please consider citing our NeurIPS 2026 paper:
 
 ```bibtex
-@inproceedings{abdisarabshali2026blend,
-  title={BLEND: Balancing Personalization vs. Generalization in Federated Vision-Language Models},
-  author={Abdisarabshali, Payam and Nadimi, Fardis and Borazjani, Kasra and Khosravan, Naji and Jin, Richeng and Hosseinalipour, Seyyedali},
-  booktitle={Conference on Neural Information Processing Systems},
-  year={2026}
+@inproceedings{
+abdisarabshali2026blend,
+title={{BLEND}: Balancing Personalization vs. Generalization in Federated Vision{\textendash}Language Models},
+author={Payam Abdisarabshali and Fardis Nadimi and Kasra Borazjani and Naji Khosravan and Richeng Jin and Seyyedali Hosseinalipour},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=DLc8g7y9QA}
 }
 ```
